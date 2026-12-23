@@ -8,7 +8,7 @@ class PairingConfigLabelTest {
     @Test
     fun sanitizeKeepsOptionalPcLabel() {
         val config = PairingConfig.sanitize(
-            host = "192.168.0.11",
+            host = "192.168.1.20",
             port = 8742,
             deviceId = "phone-1",
             token = "abc123",
@@ -20,7 +20,7 @@ class PairingConfigLabelTest {
     @Test
     fun sanitizeTrimsPcLabel() {
         val config = PairingConfig.sanitize(
-            host = "192.168.0.11",
+            host = "192.168.1.20",
             port = 8742,
             deviceId = "phone-1",
             token = "abc123",
@@ -32,7 +32,7 @@ class PairingConfigLabelTest {
     @Test
     fun sanitizePreservesReconnectPreferences() {
         val config = PairingConfig.sanitize(
-            host = "192.168.0.11",
+            host = "192.168.1.20",
             port = 8742,
             deviceId = "phone-1",
             token = "abc123",

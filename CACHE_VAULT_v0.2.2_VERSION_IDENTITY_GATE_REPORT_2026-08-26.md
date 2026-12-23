@@ -7,7 +7,7 @@ windowed launch occurred in this pass.
 ---
 
 ## 1. Worktree path
-`C:\Users\KickA\Desktop\CacheVault-v0.2.2-profile-isolation`
+`C:\Users\Example\Desktop\CacheVault-v0.2.2-profile-isolation`
 
 ## 2. Branch and HEAD before changes
 ```text

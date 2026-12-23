@@ -1,6 +1,6 @@
 'On your PC: Settings → Mobile Access → Pair Android Device' | TextView | [64,349][1016,477]
 "Use your PC's LAN IP — not localhost or 127.0.0.1." | TextView | [64,515][970,566]
-'192.168.0.11\nI' | EditText | [64,604][1016,809]
+'192.168.1.20\nI' | EditText | [64,604][1016,809]
 'PC host (LAN IP)' | TextView | [115,605][419,656]
 '8742' | EditText | [64,847][1016,1052]
 'Port' | TextView | [115,848][192,899]

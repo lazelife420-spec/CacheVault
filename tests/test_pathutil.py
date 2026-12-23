@@ -2,7 +2,7 @@ from cache_vault.core import pathutil
 
 
 def test_is_local_path_drive_and_unc():
-    assert pathutil.is_local_path(r"C:\Users\KickA\Desktop\notes.txt")
+    assert pathutil.is_local_path(r"C:\Users\Example\Desktop\notes.txt")
     assert pathutil.is_local_path(r"D:\folder")
     assert pathutil.is_local_path(r"\\server\share\file.log")
     assert pathutil.is_local_path('"C:\\Program Files\\App\\app.exe"')  # quoted

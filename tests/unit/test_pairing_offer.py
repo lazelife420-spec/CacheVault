@@ -7,10 +7,10 @@ from cache_vault.core.mobile.pairing_offer import PairingOfferManager, PAIRING_O
 
 def test_create_pairing_offer():
     mgr = PairingOfferManager(ttl_seconds=300)
-    offer = mgr.create_offer(host="192.168.0.16", port=8742)
+    offer = mgr.create_offer(host="192.168.1.21", port=8742)
     assert offer.token is not None
     assert len(offer.token) >= 32
-    assert offer.host == "192.168.0.16"
+    assert offer.host == "192.168.1.21"
     assert offer.port == 8742
     assert not offer.consumed
     assert not offer.is_expired
@@ -19,7 +19,7 @@ def test_create_pairing_offer():
     payload_json = offer.to_qr_payload()
     data = json.loads(payload_json)
     assert data["v"] == 1
-    assert data["host"] == "192.168.0.16"
+    assert data["host"] == "192.168.1.21"
     assert data["port"] == 8742
     assert data["token"] == offer.token
     # Permanent credentials must NOT be in QR payload
@@ -29,7 +29,7 @@ def test_create_pairing_offer():
 
 def test_pairing_offer_single_use_consumption():
     mgr = PairingOfferManager(ttl_seconds=300)
-    offer = mgr.create_offer(host="192.168.0.16", port=8742)
+    offer = mgr.create_offer(host="192.168.1.21", port=8742)
     token = offer.token
 
     ok, reason = mgr.consume_offer(token)
@@ -44,7 +44,7 @@ def test_pairing_offer_single_use_consumption():
 
 def test_pairing_offer_expiration():
     mgr = PairingOfferManager(ttl_seconds=1)  # 1 second TTL
-    offer = mgr.create_offer(host="192.168.0.16", port=8742)
+    offer = mgr.create_offer(host="192.168.1.21", port=8742)
     token = offer.token
 
     time.sleep(1.1)

@@ -40,15 +40,15 @@ def test_lan_ip_guidance_when_no_ips(monkeypatch):
 
 
 def test_lan_ip_guidance_single_ip():
-    text = lan_ip_guidance(["192.168.0.16"], port=8742)
+    text = lan_ip_guidance(["192.168.1.21"], port=8742)
     assert "Recommended connection" in text
-    assert "192.168.0.16" in text
+    assert "192.168.1.21" in text
     assert "Port: 8742" in text
 
 
 def test_lan_ip_guidance_multiple_ips():
-    text = lan_ip_guidance(["192.168.0.11", "172.29.64.1"], port=8742)
-    assert "192.168.0.11" in text
+    text = lan_ip_guidance(["192.168.1.20", "172.29.64.1"], port=8742)
+    assert "192.168.1.20" in text
     assert "172.29.64.1" in text
     assert "Advanced" in text
 
@@ -58,12 +58,12 @@ def test_pairing_success_masks_token_by_default():
         device_id="dev-abc",
         token="tok-secret",
         port=8742,
-        ips=["192.168.0.16"],
+        ips=["192.168.1.21"],
     )
     assert "dev-abc" in text
     assert "tok-secret" not in text
     assert "8742" in text
-    assert "192.168.0.16" in text
+    assert "192.168.1.21" in text
 
 
 def test_copy_all_setup_info_contains_host_port_device_token():

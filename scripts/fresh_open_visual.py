@@ -33,8 +33,8 @@ def ui_texts(xml_text: str) -> str:
 def check_vault(xml_text: str) -> dict:
     checks = {
         "app_visible": PKG in xml_text,
-        "connected_host": "Connected · 192.168.0.11" in xml_text or (
-            "Connected" in xml_text and "192.168.0.11" in xml_text
+        "connected_host": "Connected · 192.168.1.20" in xml_text or (
+            "Connected" in xml_text and "192.168.1.20" in xml_text
         ),
         "not_loading_only": "Loading…" not in xml_text or "Connected" in xml_text,
         "images_nav": "Images" in xml_text,
@@ -72,8 +72,8 @@ def wait_connected(timeout: float = 12.0) -> tuple[str, bool]:
     last = ""
     while time.time() < deadline:
         last = dump_ui()
-        if "Connected · 192.168.0.11" in last or (
-            "Connected" in last and "192.168.0.11" in last and "Loading…" not in last
+        if "Connected · 192.168.1.20" in last or (
+            "Connected" in last and "192.168.1.20" in last and "Loading…" not in last
         ):
             return last, True
         time.sleep(0.5)

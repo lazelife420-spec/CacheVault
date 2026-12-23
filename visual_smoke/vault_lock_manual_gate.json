@@ -1,11 +1,11 @@
 {
-  "profile": "C:\\Users\\KickA\\AppData\\Local\\Temp\\cachevault_vault_lock_gate_kvgifhoz",
+  "profile": "C:\\Users\\Example\\AppData\\Local\\Temp\\cachevault_vault_lock_gate_kvgifhoz",
   "screenshots": {
-    "vault_control_strip.png": "C:\\Users\\KickA\\Desktop\\CacheVault\\visual_smoke\\vault_control_strip.png",
-    "inspector_tabs.png": "C:\\Users\\KickA\\Desktop\\CacheVault\\visual_smoke\\inspector_tabs.png",
-    "sidebar_collapsed.png": "C:\\Users\\KickA\\Desktop\\CacheVault\\visual_smoke\\sidebar_collapsed.png",
-    "vault_lock_settings.png": "C:\\Users\\KickA\\Desktop\\CacheVault\\visual_smoke\\vault_lock_settings.png",
-    "vault_lock_screen.png": "C:\\Users\\KickA\\Desktop\\CacheVault\\visual_smoke\\vault_lock_screen.png"
+    "vault_control_strip.png": "C:\\Users\\Example\\Desktop\\CacheVault\\visual_smoke\\vault_control_strip.png",
+    "inspector_tabs.png": "C:\\Users\\Example\\Desktop\\CacheVault\\visual_smoke\\inspector_tabs.png",
+    "sidebar_collapsed.png": "C:\\Users\\Example\\Desktop\\CacheVault\\visual_smoke\\sidebar_collapsed.png",
+    "vault_lock_settings.png": "C:\\Users\\Example\\Desktop\\CacheVault\\visual_smoke\\vault_lock_settings.png",
+    "vault_lock_screen.png": "C:\\Users\\Example\\Desktop\\CacheVault\\visual_smoke\\vault_lock_screen.png"
   },
   "checks": {
     "fresh_launch_unlocked": {
@@ -157,7 +157,7 @@
       "detail": "no forbidden claim text in smoke details"
     }
   },
-  "receipt_proof_path": "C:\\Users\\KickA\\Desktop\\CacheVault\\visual_smoke\\vault_lock_receipts.json",
-  "crash_log_path": "C:\\Users\\KickA\\AppData\\Local\\Temp\\cachevault_vault_lock_gate_kvgifhoz\\CacheVault\\crash.log",
+  "receipt_proof_path": "C:\\Users\\Example\\Desktop\\CacheVault\\visual_smoke\\vault_lock_receipts.json",
+  "crash_log_path": "C:\\Users\\Example\\AppData\\Local\\Temp\\cachevault_vault_lock_gate_kvgifhoz\\CacheVault\\crash.log",
   "overall_pass": true
 }

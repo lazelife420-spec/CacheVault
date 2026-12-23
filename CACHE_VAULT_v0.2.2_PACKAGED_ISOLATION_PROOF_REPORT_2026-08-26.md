@@ -7,7 +7,7 @@ candidate, not the official v0.2.2 release artifact.
 ---
 
 ## 1. Patch worktree path
-`C:\Users\KickA\Desktop\CacheVault-v0.2.2-profile-isolation`
+`C:\Users\Example\Desktop\CacheVault-v0.2.2-profile-isolation`
 
 ## 2. Branch and HEAD
 ```text
@@ -35,10 +35,10 @@ python -m PyInstaller packaging/cache_vault.spec --noconfirm --clean `
 
 ## 5. Candidate artifact path
 ```text
-C:\Users\KickA\Desktop\CacheVault-v0.2.2-profile-isolation\dist\candidate\v0.2.2-profile-isolation-b232844\CacheVault.exe
+C:\Users\Example\Desktop\CacheVault-v0.2.2-profile-isolation\dist\candidate\v0.2.2-profile-isolation-b232844\CacheVault.exe
 ```
 Clearly marked as a candidate, under a path distinct from any release convention. The main
-checkout's actual v0.2.1 release artifacts (`C:\Users\KickA\Desktop\CacheVault\dist\release\v0.2.1\`)
+checkout's actual v0.2.1 release artifacts (`C:\Users\Example\Desktop\CacheVault\dist\release\v0.2.1\`)
 are in a completely separate worktree/directory and were not touched, read, or overwritten.
 
 ## 6. Artifact size and SHA-256
@@ -61,7 +61,7 @@ v0.2.2 release, exactly as required.
 
 ## 8. Isolated profile path
 ```text
-C:\Users\KickA\Desktop\CacheVault-v0.2.2-profile-isolation\.packaged-proof-isolated-profile-2026-08-26
+C:\Users\Example\Desktop\CacheVault-v0.2.2-profile-isolation\.packaged-proof-isolated-profile-2026-08-26
 ```
 Freshly created, empty, immediately before launch.
 

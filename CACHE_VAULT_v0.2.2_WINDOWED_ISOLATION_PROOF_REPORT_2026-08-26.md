@@ -9,8 +9,8 @@ change, commit, tag, push, publish, or GitHub action occurred.
 
 ## Command used
 ```text
-cd C:\Users\KickA\Desktop\CacheVault-v0.2.2-profile-isolation
-python.exe app.py --profile-dir "C:\Users\KickA\Desktop\CacheVault-v0.2.2-profile-isolation\.windowed-proof-isolated-profile-2026-08-26"
+cd C:\Users\Example\Desktop\CacheVault-v0.2.2-profile-isolation
+python.exe app.py --profile-dir "C:\Users\Example\Desktop\CacheVault-v0.2.2-profile-isolation\.windowed-proof-isolated-profile-2026-08-26"
 ```
 Run from source, in the fresh patch worktree (`fix/v0.2.2-profile-isolation` @ `b232844`). Not the
 packaged binary.

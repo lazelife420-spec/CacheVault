@@ -139,7 +139,7 @@ The existing temporary package was checked without rebuilding it:
 
 ```text
 EXPECTED_OLD_PACKAGE_SHA256 = 6e18b55c62e3abe6f860e7bfe08b0f0fa8df8acc6fc32d97b168e45b2aeecf8e
-FOUND = C:\Users\KickA\AppData\Local\Temp\cv-vl2-r1-frozen-candidate-85a4d15739694c609adce26bbc57ebac\dist\CacheVault.exe
+FOUND = C:\Users\Example\AppData\Local\Temp\cv-vl2-r1-frozen-candidate-85a4d15739694c609adce26bbc57ebac\dist\CacheVault.exe
 SIZE_BYTES = 43642564
 COMPUTED_RAW_SHA256 = 6e18b55c62e3abe6f860e7bfe08b0f0fa8df8acc6fc32d97b168e45b2aeecf8e
 PACKAGE_CUSTODY = MATCH

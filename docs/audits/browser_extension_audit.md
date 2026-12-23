@@ -6,7 +6,7 @@ This report evaluates the current state of browser extension integration and def
 
 | Metric / Component | Status | Details |
 |---|---|---|
-| **Extension Path** | Not present | Out of scope for v0.1.4 MVP as per [CODEBASE_AUDIT.md](file:///c:/Users/KickA/Desktop/CacheVault/docs/audits/CODEBASE_AUDIT.md#L361). |
+| **Extension Path** | Not present | Out of scope for v0.1.4 MVP as per [CODEBASE_AUDIT.md](file:///c:/Users/Example/Desktop/CacheVault/docs/audits/CODEBASE_AUDIT.md#L361). |
 | **Manifest Version** | Target Manifest V3 | Standard modern extension layout. |
 | **Current Permissions** | None | Targets minimal permission scope. |
 | **Popup/Background Scripts**| None | None present in the workspace. |

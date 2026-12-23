@@ -1,7 +1,7 @@
 {
   "manual_setup_ui": {
     "pass": true,
-    "host": "192.168.0.11",
+    "host": "192.168.1.20",
     "port": 8742,
     "device_id": "manual-pair-gate"
   },
@@ -33,9 +33,9 @@
   "unauthenticated_send_rejected": true,
   "pass": true,
   "screenshots": [
-    "C:\\Users\\KickA\\Desktop\\CacheVault\\visual_smoke\\mobile_manual_setup.png",
-    "C:\\Users\\KickA\\Desktop\\CacheVault\\visual_smoke\\share_smoke_01_simple_mode.png",
-    "C:\\Users\\KickA\\Desktop\\CacheVault\\visual_smoke\\share_smoke_02_after_send.png"
+    "C:\\Users\\Example\\Desktop\\CacheVault\\visual_smoke\\mobile_manual_setup.png",
+    "C:\\Users\\Example\\Desktop\\CacheVault\\visual_smoke\\share_smoke_01_simple_mode.png",
+    "C:\\Users\\Example\\Desktop\\CacheVault\\visual_smoke\\share_smoke_02_after_send.png"
   ],
-  "receipt_path": "C:\\Users\\KickA\\AppData\\Local\\CacheVault\\mobile_access_receipts.json"
+  "receipt_path": "C:\\Users\\Example\\AppData\\Local\\CacheVault\\mobile_access_receipts.json"
 }

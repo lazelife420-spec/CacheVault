@@ -48,7 +48,7 @@ def _mobile_report(paired_count=1):
             "paired_count": paired_count,
         },
         "routes": {},
-        "local_ip": "192.168.0.11",
+        "local_ip": "192.168.1.20",
         "mdns_advertising": True,
         "pairing_status": "Ready",
         "last_connection": "2026-07-02 12:00",

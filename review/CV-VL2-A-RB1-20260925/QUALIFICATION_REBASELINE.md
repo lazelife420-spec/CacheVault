@@ -79,7 +79,7 @@ The package was built from the verified candidate with a new temporary output an
 COMMAND = python -m PyInstaller packaging/cache_vault.spec --noconfirm --clean --distpath <new-temp>\dist --workpath <new-temp>\work
 BUILD_RESULT = PASS
 BUILD_EXIT = 0
-NEW_TEMP_PACKAGE_PATH = C:\Users\KickA\AppData\Local\Temp\cv-vl2-rb1-544f9443dbb741af9b46fa416d39c127\dist\CacheVault.exe
+NEW_TEMP_PACKAGE_PATH = C:\Users\Example\AppData\Local\Temp\cv-vl2-rb1-544f9443dbb741af9b46fa416d39c127\dist\CacheVault.exe
 NEW_TEMP_PACKAGE_BYTES = 43642981
 NEW_TEMP_PACKAGE_SHA256 = 4031161561d68712973e1c888cd65ef7c3bf92e3d4f54d5293fbe6063ec10519
 ```

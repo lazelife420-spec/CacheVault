@@ -7,7 +7,7 @@ launch happened at any point in this pass.
 ---
 
 ## 1. Patch worktree path
-`C:\Users\KickA\Desktop\CacheVault-v0.2.2-profile-isolation` — a fresh `git worktree`, distinct
+`C:\Users\Example\Desktop\CacheVault-v0.2.2-profile-isolation` — a fresh `git worktree`, distinct
 from the diagnostic worktree (`CacheVault-isolation-diagnostic-ab0b9a0`), which was read only for
 reference (its `--profile-probe` diagnostic informed this patch's design) and was not committed to,
 not modified, and not deleted.

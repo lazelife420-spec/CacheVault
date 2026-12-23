@@ -299,7 +299,7 @@ def main() -> int:
         device_id, token = fresh_pair(device_id="share-gate-phone", device_name="Samsung Gate Phone")
         code, _ = curl_status(device_id, token, host=host)
         if code != 200:
-            host = "192.168.0.16"
+            host = "192.168.1.21"
             code, _ = curl_status(device_id, token, host=host)
         if code != 200:
             print(json.dumps({"pass": False, "error": f"bridge not reachable (status {code})"}))

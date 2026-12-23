@@ -296,13 +296,13 @@ def test_copy_path(h):
     vault = FakeVault()
     vault.storage.clips["c1"] = make_clip(
         classification=models.CLASS_PATH,
-        content="C:\\Users\\KickA\\Documents\\file.txt",
+        content="C:\\Users\\Example\\Documents\\file.txt",
     )
     app = make_app(h, vault)
 
     app._copy_path("c1")
 
-    assert h.sysclip.text == "C:\\Users\\KickA\\Documents\\file.txt"
+    assert h.sysclip.text == "C:\\Users\\Example\\Documents\\file.txt"
     assert_no_history_entry(h)
 
 

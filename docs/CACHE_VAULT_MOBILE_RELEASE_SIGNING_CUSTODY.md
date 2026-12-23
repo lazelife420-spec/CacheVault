@@ -41,7 +41,7 @@ kept only for reference.
 | Primary | `C:\Users\<account>\CacheVaultSigning\cachevault-mobile-release.jks` | No (this machine's local filesystem is the working copy) | — |
 | Backup 1 | `C:\Users\<account>\CacheVaultSigning\backup-local\cachevault-mobile-release.jks.gpg` | Yes — AES-256, GPG symmetric | No — same machine |
 | Backup 2 | `C:\Users\<account>\Documents\CacheVaultSigning-Backup\cachevault-mobile-release.jks.gpg` | Yes — AES-256, GPG symmetric | No — same machine |
-| Backup 3 | Galaxy S23 (`R3CW40FY82W`), `/sdcard/Download/cachevault-signing-backup/cachevault-mobile-release.jks.gpg` | Yes — AES-256, GPG symmetric | **Yes** — genuinely separate physical device |
+| Backup 3 | Galaxy S23 (`EXAMPLE0001`), `/sdcard/Download/cachevault-signing-backup/cachevault-mobile-release.jks.gpg` | Yes — AES-256, GPG symmetric | **Yes** — genuinely separate physical device |
 
 Password files live separately from the keystore, at
 `C:\Users\<account>\CacheVaultSigning-Password\.storepass` /
@@ -137,7 +137,7 @@ working directory does.
 ## Installed-device compatibility (2026-07-14)
 
 The CacheVault Mobile build already installed on the test Galaxy S23
-(`R3CW40FY82W`) — `versionName=0.1.3-rc6`, `versionCode=6` — is signed with
+(`EXAMPLE0001`) — `versionName=0.1.3-rc6`, `versionCode=6` — is signed with
 the **standard Android SDK shared debug certificate**
 (`CN=Android Debug`, SHA-256 `EE:12:24:93:B2:DC:00:DD:94:66:1E:11:58:E9:D7:CA:B5:6F:6D:1F:68:7A:84:A5:FD:05:B3:DD:6E:DA:C9:EF`),
 confirmed by pulling `base.apk` off the device and running

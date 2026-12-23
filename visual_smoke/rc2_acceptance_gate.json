@@ -2,7 +2,7 @@
   "tag": "v0.1.3-rc2",
   "branch": "feature/cache-vault-desktop-hardening",
   "package_commit": "a836d79706e04d8579c721560b9cd356df980484",
-  "zip_path": "c:\\Users\\KickA\\Desktop\\CacheVault\\dist\\release\\v0.1.3-rc2\\CacheVault-v0.1.3-rc2-windows.zip",
+  "zip_path": "c:\\Users\\Example\\Desktop\\CacheVault\\dist\\release\\v0.1.3-rc2\\CacheVault-v0.1.3-rc2-windows.zip",
   "expected_sha256": "0bf657cf80150192d792bad0b060f98ce8558236a1cf34a011887649dbbe6d94",
   "step1_extraction": {
     "ok": true,
@@ -10,7 +10,7 @@
     "sha256_expected": "0bf657cf80150192d792bad0b060f98ce8558236a1cf34a011887649dbbe6d94",
     "sha256_match": true,
     "sha256sums_file_match": true,
-    "extract_path": "C:\\Users\\KickA\\AppData\\Local\\Temp\\cv-rc2-accept-d1n7q6zl",
+    "extract_path": "C:\\Users\\Example\\AppData\\Local\\Temp\\cv-rc2-accept-d1n7q6zl",
     "zip_entries": [
       "CacheVault.exe",
       "RELEASE_NOTES.md"
@@ -106,8 +106,8 @@
         "receipts_included": true,
         "sha256sums_included": true
       },
-      "sample_zip": "C:\\Users\\KickA\\AppData\\Local\\Temp\\tmpqw7uh4hz\\text-export.zip",
-      "receipt_path": "C:\\Users\\KickA\\AppData\\Local\\Temp\\tmpqw7uh4hz\\CacheVault\\Receipts\\2026-06-17\\export_zip_created-fe4199c0f2b64c928138acb30483033e-20260617-010839.json"
+      "sample_zip": "C:\\Users\\Example\\AppData\\Local\\Temp\\tmpqw7uh4hz\\text-export.zip",
+      "receipt_path": "C:\\Users\\Example\\AppData\\Local\\Temp\\tmpqw7uh4hz\\CacheVault\\Receipts\\2026-06-17\\export_zip_created-fe4199c0f2b64c928138acb30483033e-20260617-010839.json"
     }
   },
   "step5_editable_html": {
@@ -140,7 +140,7 @@
           "copied_hash_changed": true,
           "receipt_exists": true
         },
-        "receipt_path": "C:\\Users\\KickA\\AppData\\Local\\Temp\\tmp7hb23tw_\\CacheVault\\Receipts\\2026-06-17\\editable_html_copy_created-72e2d5f371bc4bae92f40f39954eaea9-20260617-010839.json"
+        "receipt_path": "C:\\Users\\Example\\AppData\\Local\\Temp\\tmp7hb23tw_\\CacheVault\\Receipts\\2026-06-17\\editable_html_copy_created-72e2d5f371bc4bae92f40f39954eaea9-20260617-010839.json"
       }
     },
     "ok": true

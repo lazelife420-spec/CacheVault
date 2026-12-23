@@ -33,10 +33,10 @@ class TestMobileDiscovery:
         monkeypatch.setattr(
             lan_ip_mod,
             "list_lan_ipv4",
-            lambda: ["172.25.240.1", "172.21.32.1", "192.168.0.11", "172.30.128.1"],
+            lambda: ["172.25.240.1", "172.21.32.1", "192.168.1.20", "172.30.128.1"],
         )
         addrs = [socket.inet_ntoa(a) for a in _lan_addresses()]
-        assert addrs == ["192.168.0.11"]
+        assert addrs == ["192.168.1.20"]
 
     def test_lan_addresses_fall_back_to_all_when_no_home_lan(self, monkeypatch):
         """With no 192.168.x/10.x IP, advertise all detected addresses."""

@@ -31,10 +31,10 @@
   ],
   "pass": true,
   "device_id": "share-gate-phone",
-  "bridge_host": "192.168.0.11",
+  "bridge_host": "192.168.1.20",
   "bridge_port": 8742,
   "screenshots": [
-    "C:\\Users\\KickA\\Desktop\\CacheVault\\visual_smoke\\share_smoke_01_simple_mode.png",
-    "C:\\Users\\KickA\\Desktop\\CacheVault\\visual_smoke\\share_smoke_02_after_send.png"
+    "C:\\Users\\Example\\Desktop\\CacheVault\\visual_smoke\\share_smoke_01_simple_mode.png",
+    "C:\\Users\\Example\\Desktop\\CacheVault\\visual_smoke\\share_smoke_02_after_send.png"
   ]
 }

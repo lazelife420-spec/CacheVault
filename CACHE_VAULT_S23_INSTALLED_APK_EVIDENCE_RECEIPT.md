@@ -6,7 +6,7 @@
 
 ## Device identity
 
-- Serial: `R3CW40FY82W`
+- Serial: `EXAMPLE0001`
 - Model: `SM_S911W` (Samsung Galaxy S23) — matches the test device documented in `docs/CACHE_VAULT_MOBILE_RELEASE_SIGNING_CUSTODY.md`
 - `adb devices -l`: `device product:dm1qcsx model:SM_S911W device:dm1q transport_id:18`
 

@@ -17,6 +17,6 @@ class PairingSanitizeTest {
 
     @Test
     fun host_strips_whitespace() {
-        assertEquals("192.168.0.11", PairingSanitize.sanitizeHost("192.168.0.11\n"))
+        assertEquals("192.168.1.20", PairingSanitize.sanitizeHost("192.168.1.20\n"))
     }
 }

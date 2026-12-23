@@ -28,5 +28,5 @@
   "scope": "Prove Android Share Sheet end-to-end on device; no UI redesign; no protocol/security unless bug found.",
   "capture_script": "scripts/android_share_inbox_smoke.py",
   "gate_script": "scripts/post_rc3_acceptance_gate.py",
-  "note": "Harness updated for post-PR#21 Send to Cache Vault copy; device proof on R3CW40FY82W."
+  "note": "Harness updated for post-PR#21 Send to Cache Vault copy; device proof on EXAMPLE0001."
 }

@@ -1,7 +1,7 @@
 param(
     [Parameter(Mandatory = $true)][string]$Name,
     [Parameter(Mandatory = $true)][string]$Marker,
-    [string]$Serial = 'R3CW40FY82W'
+    [string]$Serial = 'EXAMPLE0001'
 )
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path

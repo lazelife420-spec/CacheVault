@@ -25,7 +25,7 @@
   "security": {
     "wrong_token_401": true,
     "denied_receipt": true,
-    "host": "192.168.0.11",
+    "host": "192.168.1.20",
     "port": 8742,
     "revoked_device_401": true,
     "revoked_receipt": true,

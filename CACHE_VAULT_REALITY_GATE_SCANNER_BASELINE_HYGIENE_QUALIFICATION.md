@@ -12,7 +12,7 @@
 
 | Item | Value |
 |------|-------|
-| Worktree | `C:\Users\KickA\Desktop\CacheVault\.claude\worktrees\cv-rg1-policy-migration` |
+| Worktree | `C:\Users\Example\Desktop\CacheVault\.claude\worktrees\cv-rg1-policy-migration` |
 | Branch | `feature/reality-gate-project-policy` |
 | HEAD | `9075ac0e55f31874c2d18a570385df449330b8df` |
 | Tree | `9c23fa44a1933d449f01696d60c4285fc5dcb0cd` |
@@ -120,10 +120,10 @@ After fixing the exclusion bug, the true pre-change state was:
 
 ```text
 [FAIL] 15 potential secret/privacy leak(s):
-  2× C:\Users\KickA in CACHE_VAULT_RELEASE_CLOSURE_R4_AUDIT.md
-  1× C:\Users\KickA in CACHE_VAULT_RELEASE_CLOSURE_R4_RECEIPT.md
-  2× C:\Users\KickA in CANONICAL_PROJECT_RECORD.md
-  7× C:\Users\KickA in docs/CACHE_VAULT_MOBILE_RELEASE_SIGNING_CUSTODY.md
+  2× C:\Users\Example in CACHE_VAULT_RELEASE_CLOSURE_R4_AUDIT.md
+  1× C:\Users\Example in CACHE_VAULT_RELEASE_CLOSURE_R4_RECEIPT.md
+  2× C:\Users\Example in CANONICAL_PROJECT_RECORD.md
+  7× C:\Users\Example in docs/CACHE_VAULT_MOBILE_RELEASE_SIGNING_CUSTODY.md
   3× deploy@cachevault.example in scripts/qa_*.py
 ```
 
@@ -153,10 +153,10 @@ Exit code: **1**
 
 | ID | File | Line | Rule | Match summary | Disposition |
 |----|------|------|------|---------------|-------------|
-| S1–S2 | `CACHE_VAULT_RELEASE_CLOSURE_R4_AUDIT.md` | 18–19 | `abs-path-username` | `C:\Users\KickA` in signing-backup path | `PRIVACY LEAK / HISTORICAL` — redacted to `C:\Users\<account>` |
-| S3 | `CACHE_VAULT_RELEASE_CLOSURE_R4_RECEIPT.md` | 18 | `abs-path-username` | `C:\Users\KickA` in signing-backup path | `PRIVACY LEAK / HISTORICAL` — redacted to `C:\Users\<account>` |
-| S4–S5 | `CANONICAL_PROJECT_RECORD.md` | 59, 467 | `abs-path-username` | `C:\Users\KickA` in worktree path and scan_secrets result table | `PRIVACY LEAK / HISTORICAL` — redacted to `C:\Users\<account>` |
-| S6–S12 | `docs/CACHE_VAULT_MOBILE_RELEASE_SIGNING_CUSTODY.md` | 41, 42, 43, 47, 73, 99, 100 | `abs-path-username` | `C:\Users\KickA` in signing keystore/backup/password paths | `PRIVACY LEAK / HISTORICAL` — redacted to `C:\Users\<account>` |
+| S1–S2 | `CACHE_VAULT_RELEASE_CLOSURE_R4_AUDIT.md` | 18–19 | `abs-path-username` | `C:\Users\Example` in signing-backup path | `PRIVACY LEAK / HISTORICAL` — redacted to `C:\Users\<account>` |
+| S3 | `CACHE_VAULT_RELEASE_CLOSURE_R4_RECEIPT.md` | 18 | `abs-path-username` | `C:\Users\Example` in signing-backup path | `PRIVACY LEAK / HISTORICAL` — redacted to `C:\Users\<account>` |
+| S4–S5 | `CANONICAL_PROJECT_RECORD.md` | 59, 467 | `abs-path-username` | `C:\Users\Example` in worktree path and scan_secrets result table | `PRIVACY LEAK / HISTORICAL` — redacted to `C:\Users\<account>` |
+| S6–S12 | `docs/CACHE_VAULT_MOBILE_RELEASE_SIGNING_CUSTODY.md` | 41, 42, 43, 47, 73, 99, 100 | `abs-path-username` | `C:\Users\Example` in signing keystore/backup/password paths | `PRIVACY LEAK / HISTORICAL` — redacted to `C:\Users\<account>` |
 | S13–S15 | `scripts/qa_clear_all_clips_visual.py`, `scripts/qa_refresh_affordance_visual.py`, `scripts/qa_search_discoverability_visual.py` | 134, 137, 104 | `real-email` | `deploy@cachevault.example` | `SCANNER FALSE POSITIVE` — `.example` is a reserved documentation TLD; added to email domain safe-list |
 
 ## G. Self-hit reproduction
@@ -198,7 +198,7 @@ See section F. Summary:
 
 4. **Removed line break in `RELEASE_NOTES.md`** so "No cloud account. No subscription." is a single line and is not falsely split into a bare "No cloud" match.
 
-5. **Redacted `C:\Users\KickA` to `C:\Users\<account>`** in:
+5. **Redacted `C:\Users\Example` to `C:\Users\<account>`** in:
    - `CACHE_VAULT_RELEASE_CLOSURE_R4_AUDIT.md` (2 occurrences)
    - `CACHE_VAULT_RELEASE_CLOSURE_R4_RECEIPT.md` (1 occurrence)
    - `CANONICAL_PROJECT_RECORD.md` (4 occurrences)
@@ -273,13 +273,13 @@ Exit code: **1** ✅
 Real username path still detected:
 
 ```markdown
-Backup at C:\Users\KickA\Documents\file.txt
+Backup at C:\Users\Example\Documents\file.txt
 ```
 
 Result:
 
 ```text
-[FAIL] ... [abs-path-username] C:\Users\KickA ...
+[FAIL] ... [abs-path-username] C:\Users\Example ...
 ```
 
 Exit code: **1** ✅
@@ -317,7 +317,7 @@ All disposable fixtures were removed after proof.
 1. Real secret pattern is detected:
    - Dummy AWS-like API key in new file → FAIL ✅
 2. Real username path is detected:
-   - `C:\Users\KickA\Documents\file.txt` in new file → FAIL ✅
+   - `C:\Users\Example\Documents\file.txt` in new file → FAIL ✅
 3. Placeholder `.example` email is no longer flagged:
    - `deploy@cachevault.example` in QA scripts → PASS ✅
 
@@ -378,10 +378,10 @@ Modified:
 - `scripts/scan_claims.py` — fixed baseline key matching; added narrow evidence-report exclusion.
 - `scripts/scan_secrets.py` — fixed relative-path exclusion bug; added `.example` email domain safe-list; added narrow evidence-report exclusion.
 - `RELEASE_NOTES.md` — removed line wrap causing false `bare-no-cloud` hit.
-- `CACHE_VAULT_RELEASE_CLOSURE_R4_AUDIT.md` — redacted `C:\Users\KickA` (2×).
-- `CACHE_VAULT_RELEASE_CLOSURE_R4_RECEIPT.md` — redacted `C:\Users\KickA` (1×).
-- `CANONICAL_PROJECT_RECORD.md` — redacted `C:\Users\KickA` (4×).
-- `docs/CACHE_VAULT_MOBILE_RELEASE_SIGNING_CUSTODY.md` — redacted `C:\Users\KickA` (7×).
+- `CACHE_VAULT_RELEASE_CLOSURE_R4_AUDIT.md` — redacted `C:\Users\Example` (2×).
+- `CACHE_VAULT_RELEASE_CLOSURE_R4_RECEIPT.md` — redacted `C:\Users\Example` (1×).
+- `CANONICAL_PROJECT_RECORD.md` — redacted `C:\Users\Example` (4×).
+- `docs/CACHE_VAULT_MOBILE_RELEASE_SIGNING_CUSTODY.md` — redacted `C:\Users\Example` (7×).
 
 Added:
 

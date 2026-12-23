@@ -95,7 +95,7 @@ The script will output the final public URLs for the ZIP, SHA256, and Release No
 
 To provide a simple, branded landing page for your downloads, you can create an `index.html` file and upload it to the root of your S3 bucket. This `index.html` can be a minimal stub for now.
 
-Create `index.html` locally in your `CacheVault` repository root (e.g., `C:\Users\KickA\Desktop\CacheVault\index.html`):
+Create `index.html` locally in your `CacheVault` repository root (e.g., `C:\Users\Example\Desktop\CacheVault\index.html`):
 
 ```html
 <!doctype html>

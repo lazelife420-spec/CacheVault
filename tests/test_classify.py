@@ -28,7 +28,7 @@ def test_classify_powershell_command():
 
 
 def test_classify_windows_path():
-    r = classify.classify(r"C:\Users\KickA\Desktop\notes.txt")
+    r = classify.classify(r"C:\Users\Example\Desktop\notes.txt")
     assert r.classification == models.CLASS_PATH
     assert r.metadata["file_name"] == "notes.txt"
     assert r.metadata["extension"] == "txt"
@@ -52,9 +52,9 @@ def test_classify_code():
 
 
 def test_classify_email():
-    r = classify.classify("zerivonforge@gmail.com")
+    r = classify.classify("user@example.com")
     assert r.classification == models.CLASS_EMAIL
-    assert r.metadata["domain"] == "gmail.com"
+    assert r.metadata["domain"] == "example.com"
 
 
 def test_classify_phone():

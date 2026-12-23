@@ -11,26 +11,26 @@ from cache_vault.ui.pairing_help import mask_token, pairing_copy_all_text, pairi
 
 
 def test_recommended_ip_prefers_192_168():
-    ips = ["172.29.64.1", "192.168.0.11", "10.0.0.5"]
-    assert recommended_lan_ipv4(ips) == "192.168.0.11"
+    ips = ["172.29.64.1", "192.168.1.20", "10.0.0.5"]
+    assert recommended_lan_ipv4(ips) == "192.168.1.20"
 
 
 def test_advanced_ips_hide_recommended():
-    ips = ["192.168.0.11", "172.29.64.1", "172.28.128.1"]
-    assert recommended_lan_ipv4(ips) == "192.168.0.11"
+    ips = ["192.168.1.20", "172.29.64.1", "172.28.128.1"]
+    assert recommended_lan_ipv4(ips) == "192.168.1.20"
     assert "172.29.64.1" in advanced_lan_ipv4(ips)
-    assert "192.168.0.11" not in advanced_lan_ipv4(ips)
+    assert "192.168.1.20" not in advanced_lan_ipv4(ips)
 
 
 def test_token_masked_by_default():
     text = pairing_success_text(
-        device_id="dev-1", token="secret-token-value", ips=["192.168.0.11"],
+        device_id="dev-1", token="secret-token-value", ips=["192.168.1.20"],
     )
     assert "secret-token-value" not in text
     assert "•" in text
     shown = pairing_success_text(
         device_id="dev-1", token="secret-token-value",
-        ips=["192.168.0.11"], show_token=True,
+        ips=["192.168.1.20"], show_token=True,
     )
     assert "secret-token-value" in shown
 
@@ -45,9 +45,9 @@ def test_copy_all_includes_host_port_device_token():
         device_id="dev-xyz",
         token="plain-token-value",
         port=8742,
-        ips=["192.168.0.11"],
+        ips=["192.168.1.20"],
     )
-    assert "Host: 192.168.0.11" in text
+    assert "Host: 192.168.1.20" in text
     assert "Port: 8742" in text
     assert "Device ID: dev-xyz" in text
     assert "Token: plain-token-value" in text

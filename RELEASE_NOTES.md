@@ -166,7 +166,7 @@ Builds up to and including v0.2.3 embed the retired founder authority and **cann
 - Package `com.prooffoundry.cachevaultmobile`, `versionName 0.2.1`, `versionCode 8`
 - Signing verified via `apksigner verify --print-certs`: v2 scheme, RSA 4096-bit, certificate SHA-256 `c2eb5c42a684326ceba1289e65e9690ed71daf770de64e2b83a42bce04026a2c` — **identical to the published `v0.2.0` production signing key**
 - Content provenance confirmed via `dexdump`: contains the current-source `ImageGallery`/`ImageViewerScreen` classes (the documented `v0.2.1` gallery-viewer feature)
-- Installed on the real test device (Galaxy S23, `R3CW40FY82W`) as an in-place upgrade — Android's own signature-continuity check accepted it, itself confirming certificate continuity
+- Installed on the real test device (Galaxy S23, `EXAMPLE0001`) as an in-place upgrade — Android's own signature-continuity check accepted it, itself confirming certificate continuity
 - Real end-to-end interop proven: LAN mDNS discovery, manual pairing exchange, authenticated read operations (asset fetches), and the Gate B disable/re-enable lifecycle (bridge stopped in 0.616s, bounded) all verified against live hardware over real Wi-Fi
 
 ## What is new in v0.2.1

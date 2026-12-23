@@ -1,4 +1,4 @@
-param([Parameter(Mandatory=$true)][string]$Text,[string]$Serial='R3CW40FY82W')
+param([Parameter(Mandatory=$true)][string]$Text,[string]$Serial='EXAMPLE0001')
 $ErrorActionPreference='Stop'
 $root=Split-Path -Parent $MyInvocation.MyCommand.Path
 & adb -s $Serial shell uiautomator dump /sdcard/cv_mobile_tap.xml | Out-Null

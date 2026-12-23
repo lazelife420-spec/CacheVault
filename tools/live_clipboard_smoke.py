@@ -47,9 +47,9 @@ def set_clip(text: str) -> None:
 SAMPLES = [
     ("https://github.com/anthropics/claude-code", "link"),
     ("git clone https://github.com/foo/bar.git", "command"),
-    (r"C:\Users\KickA\Desktop\notes.txt", "path"),
+    (r"C:\Users\Example\Desktop\notes.txt", "path"),
     ("def add(a, b):\n    return a + b", "code"),
-    ("zerivonforge@gmail.com", "email"),
+    ("user@example.com", "email"),
     ("sk-abc123DEF456ghi789JKL0mno", "SENSITIVE"),
 ]
 

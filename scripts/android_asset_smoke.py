@@ -382,7 +382,7 @@ def mobile_settings() -> dict:
 def bridge_host_port() -> tuple[str, int]:
     s = mobile_settings()
     port = int(s.get("mobile_access_port", 8742))
-    host = "192.168.0.11"
+    host = "192.168.1.20"
     return host, port
 
 
@@ -574,7 +574,7 @@ def verify_receipts(before: int, clip_id: str | None) -> dict:
         if r.get("device_id") == "pixel-live"
         and r.get("result") == "ok"
         and r.get("action") in {"get_asset", "share", "save", "list_clips", "get_clip"}
-        and r.get("remote_ip") not in {None, "192.168.0.11", "127.0.0.1"}
+        and r.get("remote_ip") not in {None, "192.168.1.20", "127.0.0.1"}
     ]
     checks["phone_lan_ip"] = len(phone_ip_hits) > 0
     return {"checks": checks, "new_receipts": len(new_rows), "by_action": {k: len(v) for k, v in by_action.items()}}

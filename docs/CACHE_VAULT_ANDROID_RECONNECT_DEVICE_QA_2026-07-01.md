@@ -51,9 +51,9 @@ Date: 2026-07-01
 - Branch: `mobile/android-reconnect-lifecycle-qa`
 - Remote tracking: pushed to `origin`
 - Top commit: `5587924 fix: align mobile bridge repair and companion runtime`
-- APK path: `C:\Users\KickA\Desktop\CacheVault\android\app\build\outputs\apk\debug\app-debug.apk`
+- APK path: `C:\Users\Example\Desktop\CacheVault\android\app\build\outputs\apk\debug\app-debug.apk`
 - APK SHA256: `A1DBA223B4428158CA0A30F274E1CDB180CF5A328A4464A4796ED01739F76E33`
-- Device serial: `R3CW40FY82W`
+- Device serial: `EXAMPLE0001`
 - Device model: `SM-S911W`
 - Android version: `16`
 - Android SDK: `36`
@@ -98,19 +98,19 @@ below for full detail; original values above left intact for history):
   - `Desktop runtime mismatch caused false no-typing repair failure`
 - Observed:
   - Phone was talking to stale packaged desktop app:
-    `C:\Users\KickA\Desktop\CacheVault\dist\CacheVault.exe`
+    `C:\Users\Example\Desktop\CacheVault\dist\CacheVault.exe`
   - That listener returned:
     `POST /mobile/v1/pair-device -> 405 method_not_allowed`
   - After stopping the stale packaged process and launching current branch desktop with:
     `python app.py`
     the same route returned `200`.
   - Tapping `Re-pair` on Android moved from repair sheet to connected home screen.
-  - Desktop receipt log shows `pair_device ok` from phone IP `192.168.0.25`, followed by `status ok` and `list_clips ok`.
+  - Desktop receipt log shows `pair_device ok` from phone IP `192.168.1.30`, followed by `status ok` and `list_clips ok`.
 - Evidence:
   - Android screenshot:
-    `C:\Users\KickA\Desktop\CacheVault\qa_artifacts\android_reconnect_2026-07-01\android\repair_retry_screen.png`
+    `C:\Users\Example\Desktop\CacheVault\qa_artifacts\android_reconnect_2026-07-01\android\repair_retry_screen.png`
   - Android UI dump:
-    `C:\Users\KickA\Desktop\CacheVault\qa_artifacts\android_reconnect_2026-07-01\android\cachevault_ui_repair_retry.xml`
+    `C:\Users\Example\Desktop\CacheVault\qa_artifacts\android_reconnect_2026-07-01\android\cachevault_ui_repair_retry.xml`
 - Verdict for this subtest:
   - `PASS_WITH_RUNTIME_CONSTRAINT`
 - Meaning:
@@ -143,15 +143,15 @@ below for full detail; original values above left intact for history):
 
 ## Evidence Paths
 
-- Android screenshots directory: `C:\Users\KickA\Desktop\CacheVault\qa_artifacts\android_reconnect_2026-07-01\android\`
-- Desktop screenshots directory: `C:\Users\KickA\Desktop\CacheVault\qa_artifacts\android_reconnect_2026-07-01\desktop\`
-- Logcat path on failure: `C:\Users\KickA\Desktop\CacheVault\android_reconnect_logcat_2026-07-01.txt`
+- Android screenshots directory: `C:\Users\Example\Desktop\CacheVault\qa_artifacts\android_reconnect_2026-07-01\android\`
+- Desktop screenshots directory: `C:\Users\Example\Desktop\CacheVault\qa_artifacts\android_reconnect_2026-07-01\desktop\`
+- Logcat path on failure: `C:\Users\Example\Desktop\CacheVault\android_reconnect_logcat_2026-07-01.txt`
 
 ## Live Device QA Pass (2026-07-01, 22:20-22:52, First-Hand)
 
 Executed against the preflight-verified clean-source runtime (`python app.py`,
 PID `8876`, `C:\Python313\python.exe app.py`; Android `mobile/android-reconnect-lifecycle-qa`
-top commit `4efc452` at test time) on device `R3CW40FY82W`. All actions driven
+top commit `4efc452` at test time) on device `EXAMPLE0001`. All actions driven
 directly via `adb` (screenshots, UI dumps, taps, logcat) with fresh evidence
 saved to `qa_artifacts\android_reconnect_2026-07-01\android\step3_*` and
 `...\desktop\desktop_step3_*`.
@@ -182,7 +182,7 @@ saved to `qa_artifacts\android_reconnect_2026-07-01\android\step3_*` and
   Evidence: `step3_07_after_connect_fixed.png`, `step3_11_reconnect_attempt.png`.
 - **`Re-pair` (one-tap): `PASS_WITH_RUNTIME_CONSTRAINT` (reconfirmed).**
   After the rejection above, tapping `Re-pair` immediately connected:
-  phone showed "Connected - 192.168.0.11" with live vault counts (228 Text
+  phone showed "Connected - 192.168.1.20" with live vault counts (228 Text
   Clips, 256 Links, 151 Code, 10 Commands, 183 Screenshots) matching the
   desktop's 839-item vault. Desktop still showed only "Mobile: Paired (1)"
   with no distinct online/offline indicator on the Command Center screen.
@@ -310,7 +310,7 @@ retest).
 
 ### Live retest (2026-07-02, 00:07-00:13, clean source, final APK)
 
-Full sequence executed on-device (`R3CW40FY82W`), APK SHA256
+Full sequence executed on-device (`EXAMPLE0001`), APK SHA256
 `9cf3178fcdeeda3c65c093380be0cbb8517d0b813a0a108000cc56aba472e934`. Full
 per-artifact detail and SHA256s are in
 `docs/CACHE_VAULT_ANDROID_RECONNECT_EVIDENCE_MANIFEST_2026-07-01.md`,
@@ -408,7 +408,7 @@ duplicated or misinterpreted.
 Run this before every phone QA pass to confirm runtime custody:
 
 ```powershell
-cd C:\Users\KickA\Desktop\CacheVault
+cd C:\Users\Example\Desktop\CacheVault
 
 # Confirm no stale packaged CacheVault listener is running
 Get-CimInstance Win32_Process |
@@ -425,7 +425,7 @@ netstat -ano | findstr ":8742"
 For source-branch QA:
 
 ```powershell
-cd C:\Users\KickA\Desktop\CacheVault
+cd C:\Users\Example\Desktop\CacheVault
 python app.py
 ```
 
@@ -440,7 +440,7 @@ adb logcat -c
 If any issue occurs:
 
 ```powershell
-adb logcat -d > C:\Users\KickA\Desktop\CacheVault\android_reconnect_logcat_2026-07-01.txt
+adb logcat -d > C:\Users\Example\Desktop\CacheVault\android_reconnect_logcat_2026-07-01.txt
 ```
 
 ## Run Sheet
@@ -486,7 +486,7 @@ adb logcat -d > C:\Users\KickA\Desktop\CacheVault\android_reconnect_logcat_2026-
 - Actual result:
   - `PARTIAL`, confirmed live 2026-07-01 22:20-22:52. A paired device record
     (`phone-1` / "Test Pixel") does persist on disk across desktop restarts,
-    and the phone shows PC name/IP ("Connected - 192.168.0.11") after a
+    and the phone shows PC name/IP ("Connected - 192.168.1.20") after a
     successful `Re-pair`. However, the record's mere existence did **not**
     let the phone reconnect via `Connect this time` (see Step 3: rejected).
     Desktop-side confirmation of the trusted-phone entry (a dedicated
@@ -597,7 +597,7 @@ adb logcat -d > C:\Users\KickA\Desktop\CacheVault\android_reconnect_logcat_2026-
     sheet (explicit consent, not a default). Killed and restarted the desktop
     process, force-stopped and relaunched the phone app. It reconnected
     silently with no approval prompt and no manual token/code entry, showing
-    "Connected · 192.168.0.11" immediately. Verified server-side: the
+    "Connected · 192.168.1.20" immediately. Verified server-side: the
     device's `last_seen_at` in `settings.json` updated to the exact second
     shown on the phone's clock, confirming a real authenticated reconnect,
     not a stale cached UI state.
@@ -704,7 +704,7 @@ adb logcat -d > C:\Users\KickA\Desktop\CacheVault\android_reconnect_logcat_2026-
     anywhere in the desktop source at all, so there is no code path that
     could ever attempt to wake a killed app. Reopening the app (a user
     action, not a PC-initiated wake) correctly resumed the reconnect flow,
-    showing an honest "Connected · 192.168.0.11" status. The discovery
+    showing an honest "Connected · 192.168.1.20" status. The discovery
     sheet's own copy already states "A killed app cannot be woken by the
     PC."
 - Android screenshot filename/path:

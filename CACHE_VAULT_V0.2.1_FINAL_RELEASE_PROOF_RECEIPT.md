@@ -19,7 +19,7 @@ Android certificate SHA-256:  c2eb5c42a684326ceba1289e65e9690ed71daf770de64e2b83
                                (exact match, production key, same as published v0.2.0)
 Android versionName/versionCode: 0.2.1 / 8
 
-S23 device:                  Samsung Galaxy S23, serial R3CW40FY82W
+S23 device:                  Samsung Galaxy S23, serial EXAMPLE0001
 Interop result:               PASS - mDNS discovery, pairing, authenticated
                                read operations, disable (0.616s, bounded),
                                re-enable all verified on live hardware

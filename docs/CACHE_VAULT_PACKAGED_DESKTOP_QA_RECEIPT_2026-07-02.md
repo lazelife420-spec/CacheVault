@@ -27,7 +27,7 @@ Date: 2026-07-02
 
 ## Fresh packaged artifact
 
-- Path: `C:\Users\KickA\Desktop\CacheVault\dist\CacheVault.exe`
+- Path: `C:\Users\Example\Desktop\CacheVault\dist\CacheVault.exe`
 - SHA256: `43096DE565D6F14735D64F4F093641ECA00D5BAF22B86FDB7577B31AEA81F191`
 - Size: `43177099` bytes
 - Modified time: `2026-07-02T15:21:46.1784804-07:00`
@@ -65,13 +65,13 @@ Date: 2026-07-02
   - Packaged mobile pair: `PASS`
   - Authenticated `/mobile/v1/status`: `200`
   - Bad token rejected: `401`
-  - Bridge host: `192.168.0.11`
+  - Bridge host: `192.168.1.20`
   - Bridge port: `8742`
   - Mobile API version: `1`
 
 ## Real Android phone proof against the packaged EXE
 
-- Attached device present during test: `R3CW40FY82W`
+- Attached device present during test: `EXAMPLE0001`
 - `python scripts\android_share_inbox_smoke.py`: `PASS`
 - What this proved against the packaged desktop:
   - Android phone paired successfully to the fresh packaged EXE.

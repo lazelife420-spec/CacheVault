@@ -16,8 +16,8 @@ class PairingSelfHealTest {
         assertFalse(PairingSanitize.isUsableHost(""))
         assertFalse(PairingSanitize.isUsableHost("   "))
 
-        assertTrue(PairingSanitize.isUsableHost("192.168.0.16"))
-        assertTrue(PairingSanitize.isUsableHost("192.168.0.11"))
+        assertTrue(PairingSanitize.isUsableHost("192.168.1.21"))
+        assertTrue(PairingSanitize.isUsableHost("192.168.1.20"))
         assertTrue(PairingSanitize.isUsableHost("desktop-pc.local"))
     }
 
@@ -32,7 +32,7 @@ class PairingSelfHealTest {
         )
         assertFalse(badConfig.hasUsableHost())
 
-        val goodConfig = badConfig.copy(host = "192.168.0.16")
+        val goodConfig = badConfig.copy(host = "192.168.1.21")
         assertTrue(goodConfig.hasUsableHost())
         assertEquals("s23-test-device", goodConfig.deviceId)
         assertEquals("s23-test-token", goodConfig.token)
@@ -41,7 +41,7 @@ class PairingSelfHealTest {
     @Test
     fun testEndpointSelfHealPreservesIdentity() {
         val stalePairing = PairingConfig(
-            host = "192.168.0.11",
+            host = "192.168.1.20",
             port = 8742,
             deviceId = "s23-test-device",
             token = "s23-test-token",
@@ -50,7 +50,7 @@ class PairingSelfHealTest {
 
         val discoveredNewEndpoint = DiscoveredPc(
             displayName = "My Desktop PC",
-            host = "192.168.0.16",
+            host = "192.168.1.21",
             port = 8742
         )
 
@@ -60,7 +60,7 @@ class PairingSelfHealTest {
             port = discoveredNewEndpoint.port
         )
 
-        assertEquals("192.168.0.16", healedPairing.host)
+        assertEquals("192.168.1.21", healedPairing.host)
         assertEquals(8742, healedPairing.port)
         assertEquals("s23-test-device", healedPairing.deviceId)
         assertEquals("s23-test-token", healedPairing.token)

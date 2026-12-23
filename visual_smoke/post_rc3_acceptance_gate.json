@@ -17,7 +17,7 @@
   "android_build": {
     "pass": true,
     "returncode": 0,
-    "apk": "C:\\Users\\KickA\\Desktop\\CacheVault\\android\\app\\build\\outputs\\apk\\debug\\app-debug.apk",
+    "apk": "C:\\Users\\Example\\Desktop\\CacheVault\\android\\app\\build\\outputs\\apk\\debug\\app-debug.apk",
     "share_assistant_manifest": true,
     "send_intent": true,
     "tail": " :app:bundleReleaseClassesToCompileJar UP-TO-DATE\n> Task :app:compileReleaseUnitTestKotlin UP-TO-DATE\n> Task :app:preReleaseUnitTestBuild UP-TO-DATE\n> Task :app:javaPreCompileReleaseUnitTest UP-TO-DATE\n> Task :app:compileReleaseUnitTestJavaWithJavac NO-SOURCE\n> Task :app:processReleaseJavaRes UP-TO-DATE\n> Task :app:processReleaseUnitTestJavaRes UP-TO-DATE\n> Task :app:testReleaseUnitTest UP-TO-DATE\n> Task :app:test UP-TO-DATE\n\nBUILD SUCCESSFUL in 7s\n64 actionable tasks: 1 executed, 63 up-to-date\n"
@@ -38,12 +38,12 @@
     },
     "receipt_action": "list_recently_removed",
     "sensitive_in_receipt": false,
-    "receipt_path": "C:\\Users\\KickA\\AppData\\Local\\Temp\\cv_post_rc3_v2pkakxy\\mobile_receipts.json"
+    "receipt_path": "C:\\Users\\Example\\AppData\\Local\\Temp\\cv_post_rc3_v2pkakxy\\mobile_receipts.json"
   },
   "receipt_proof": {
     "pass": true,
-    "mobile_receipts_path": "C:\\Users\\KickA\\AppData\\Local\\Temp\\cv_rcpt_duimvrbe\\CacheVault\\mobile_receipts.json",
-    "file_receipts_dir": "C:\\Users\\KickA\\AppData\\Local\\Temp\\cv_rcpt_duimvrbe\\CacheVault\\Receipts",
+    "mobile_receipts_path": "C:\\Users\\Example\\AppData\\Local\\Temp\\cv_rcpt_duimvrbe\\CacheVault\\mobile_receipts.json",
+    "file_receipts_dir": "C:\\Users\\Example\\AppData\\Local\\Temp\\cv_rcpt_duimvrbe\\CacheVault\\Receipts",
     "actions_found": {
       "mobile_sent_to_pc": true,
       "mobile_inbox_received": true
@@ -100,20 +100,20 @@
       ],
       "pass": true,
       "device_id": "share-gate-phone",
-      "bridge_host": "192.168.0.11",
+      "bridge_host": "192.168.1.20",
       "bridge_port": 8742,
       "screenshots": [
-        "C:\\Users\\KickA\\Desktop\\CacheVault\\visual_smoke\\share_smoke_01_simple_mode.png",
-        "C:\\Users\\KickA\\Desktop\\CacheVault\\visual_smoke\\share_smoke_02_after_send.png"
+        "C:\\Users\\Example\\Desktop\\CacheVault\\visual_smoke\\share_smoke_01_simple_mode.png",
+        "C:\\Users\\Example\\Desktop\\CacheVault\\visual_smoke\\share_smoke_02_after_send.png"
       ]
     },
-    "tail": "ipt_logged\": true\n  },\n  \"inbox_before\": 34,\n  \"inbox_after\": 35,\n  \"clip\": {\n    \"id\": \"8a70b1af9ff34d8fbd8eb6203b413678\",\n    \"content\": \"Cache Vault post-RC3 gate \\u2014 https://example.com/post-rc3-share-gate\",\n    \"source_app\": \"Android Share\",\n    \"source_window\": \"SM-S911W\",\n    \"safe_id\": \"default\",\n    \"safe_name\": \"Default Safe\",\n    \"capture_mode\": \"mobile_share\",\n    \"created_at\": \"2026-06-20T18:53:24.674625+00:00\"\n  },\n  \"receipt_actions\": [\n    \"mobile_sent_to_pc\"\n  ],\n  \"pass\": true,\n  \"device_id\": \"share-gate-phone\",\n  \"bridge_host\": \"192.168.0.11\",\n  \"bridge_port\": 8742,\n  \"screenshots\": [\n    \"C:\\\\Users\\\\KickA\\\\Desktop\\\\CacheVault\\\\visual_smoke\\\\share_smoke_01_simple_mode.png\",\n    \"C:\\\\Users\\\\KickA\\\\Desktop\\\\CacheVault\\\\visual_smoke\\\\share_smoke_02_after_send.png\"\n  ]\n}\n"
+    "tail": "ipt_logged\": true\n  },\n  \"inbox_before\": 34,\n  \"inbox_after\": 35,\n  \"clip\": {\n    \"id\": \"8a70b1af9ff34d8fbd8eb6203b413678\",\n    \"content\": \"Cache Vault post-RC3 gate \\u2014 https://example.com/post-rc3-share-gate\",\n    \"source_app\": \"Android Share\",\n    \"source_window\": \"SM-S911W\",\n    \"safe_id\": \"default\",\n    \"safe_name\": \"Default Safe\",\n    \"capture_mode\": \"mobile_share\",\n    \"created_at\": \"2026-06-20T18:53:24.674625+00:00\"\n  },\n  \"receipt_actions\": [\n    \"mobile_sent_to_pc\"\n  ],\n  \"pass\": true,\n  \"device_id\": \"share-gate-phone\",\n  \"bridge_host\": \"192.168.1.20\",\n  \"bridge_port\": 8742,\n  \"screenshots\": [\n    \"C:\\\\Users\\\\Example\\\\Desktop\\\\CacheVault\\\\visual_smoke\\\\share_smoke_01_simple_mode.png\",\n    \"C:\\\\Users\\\\Example\\\\Desktop\\\\CacheVault\\\\visual_smoke\\\\share_smoke_02_after_send.png\"\n  ]\n}\n"
   },
   "desktop_smoke": {
     "pass": true,
     "screenshots": {
-      "luxury_command_center": "C:\\Users\\KickA\\Desktop\\CacheVault\\visual_smoke\\luxury_command_center.png",
-      "mobile_inbox_screen": "C:\\Users\\KickA\\Desktop\\CacheVault\\visual_smoke\\mobile_inbox_screen.png"
+      "luxury_command_center": "C:\\Users\\Example\\Desktop\\CacheVault\\visual_smoke\\luxury_command_center.png",
+      "mobile_inbox_screen": "C:\\Users\\Example\\Desktop\\CacheVault\\visual_smoke\\mobile_inbox_screen.png"
     },
     "checks": {
       "vault_status_active": true,

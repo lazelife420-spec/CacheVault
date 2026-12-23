@@ -7,7 +7,7 @@ change, rebuild, or signing occurred.
 ---
 
 ## 1. Patch worktree path
-`C:\Users\KickA\Desktop\CacheVault-v0.2.2-profile-isolation`
+`C:\Users\Example\Desktop\CacheVault-v0.2.2-profile-isolation`
 
 ## 2. Branch and HEAD
 ```text

@@ -1,9 +1,9 @@
 {
   "screenshots": {
-    "context_menu_vault_item.png": "C:\\Users\\KickA\\Desktop\\CacheVault\\visual_smoke\\context_menu_vault_item.png",
-    "context_menu_copy_clean.png": "C:\\Users\\KickA\\Desktop\\CacheVault\\visual_smoke\\context_menu_copy_clean.png",
-    "context_menu_mobile_inbox.png": "C:\\Users\\KickA\\Desktop\\CacheVault\\visual_smoke\\context_menu_mobile_inbox.png",
-    "context_menu_receipt.png": "C:\\Users\\KickA\\Desktop\\CacheVault\\visual_smoke\\context_menu_receipt.png"
+    "context_menu_vault_item.png": "C:\\Users\\Example\\Desktop\\CacheVault\\visual_smoke\\context_menu_vault_item.png",
+    "context_menu_copy_clean.png": "C:\\Users\\Example\\Desktop\\CacheVault\\visual_smoke\\context_menu_copy_clean.png",
+    "context_menu_mobile_inbox.png": "C:\\Users\\Example\\Desktop\\CacheVault\\visual_smoke\\context_menu_mobile_inbox.png",
+    "context_menu_receipt.png": "C:\\Users\\Example\\Desktop\\CacheVault\\visual_smoke\\context_menu_receipt.png"
   },
   "checks": {
     "vault_menu_has_copy_clean": {

@@ -37,9 +37,9 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-REPO = Path(r"C:\Users\KickA\Projects\Active\CV-VAULT-LOCK-2")
+REPO = Path(r"C:\Users\Example\Projects\Active\CV-VAULT-LOCK-2")
 DEFAULT_EXE = Path(
-    r"C:\Users\KickA\AppData\Local\Temp"
+    r"C:\Users\Example\AppData\Local\Temp"
     r"\cv-vl2-rb1-544f9443dbb741af9b46fa416d39c127\dist\CacheVault.exe"
 )
 HERE = Path(__file__).resolve().parent

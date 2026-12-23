@@ -5,9 +5,9 @@ Branch: fix/buyer-sim-restore-localappdata
 Commit: f450781
 
 ## 1. Guard Script Proof
-- **Requested Path**: `C:\Users\KickA\Projects\Active\CacheVault`
-- **Junction Target**: `C:\Users\KickA\Desktop\CacheVault`
-- **Git Top-level**: `C:\Users\KickA\Desktop\CacheVault`
+- **Requested Path**: `C:\Users\Example\Projects\Active\CacheVault`
+- **Junction Target**: `C:\Users\Example\Desktop\CacheVault`
+- **Git Top-level**: `C:\Users\Example\Desktop\CacheVault`
 - **Status**: Verified via `check-repo-location.ps1` and manual `dir` verification.
 
 ## 2. Environment State
